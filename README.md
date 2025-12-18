@@ -1,16 +1,19 @@
-# smartbank
+# SmartBank - Banking App UI
 
-A new Flutter project.
+A modern, visually appealing banking application UI built with Flutter. This portfolio project demonstrates my ability to create professional mobile interfaces with clean, reusable code.
 
-## Getting Started
+## 📸 Screens
 
-This project is a starting point for a Flutter application.
+**Home:** Dashboard with balance and quick actions  
+**Bank:** Card management and security  
+**History:** Transaction filtering and viewing  
+**Profile:** User settings and preferences
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Quick Start
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+git clone <repo-url>
+cd smartbank
+flutter pub get
+flutter run
+```
