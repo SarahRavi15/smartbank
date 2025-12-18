@@ -1,12 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:smartbank/tabs/bank/bank_page.dart';
-// import 'package:smartbank/tabs/bank/my_cards_screen.dart';
 import 'package:smartbank/tabs/history/history_page.dart';
-// import 'package:smartbank/tabs/history/history_screen.dart';
 import 'package:smartbank/tabs/home/home_page.dart';
-// import 'package:smartbank/tabs/home/home_screen.dart';
 import 'package:smartbank/tabs/profile/profile_page.dart';
-// import 'package:smartbank/tabs/profile/profile_screen.dart';
 
 class Dashboard extends StatefulWidget {
   const Dashboard({Key? key}) : super(key: key);

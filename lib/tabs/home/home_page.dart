@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:smartbank/tabs/history/history_page.dart';
-// import 'package:smartbank/tabs/bank/my_cards_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({Key? key}) : super(key: key);
