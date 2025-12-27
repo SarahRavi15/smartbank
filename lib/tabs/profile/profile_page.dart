@@ -147,7 +147,7 @@ class _ProfilePageState extends State<ProfilePage> {
               ),
             ),
           ),
-
+        
           // Profile Content
           SliverList(
             delegate: SliverChildBuilderDelegate((context, sectionIndex) {
@@ -157,6 +157,7 @@ class _ProfilePageState extends State<ProfilePage> {
               return Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
+                  const SizedBox(height: 12),
                   // Section Header
                   if (sectionIndex > 0) const SizedBox(height: 24),
                   Padding(
